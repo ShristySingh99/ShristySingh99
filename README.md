@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Shristy Singh
 
-**👩‍💻 2nd Year CSE Student @ GL Bajaj Institute of Technology & Management, Greater Noida**
+**👩‍💻 3rd Year CSE Student @ GL Bajaj Institute of Technology & Management, Greater Noida**
 
 I'm passionate about coding, problem-solving, and building impactful projects.
 Currently exploring Data Structures & Algorithms, Web Development, and API integration — with a focus on writing clean, efficient code.
